@@ -1,0 +1,11 @@
+let monto=parseInt(prompt("ingrese su monto a retirar"));
+let montoRestante = monto;
+billetes100 = Math.floor(montoRestante / 100);
+montoRestante=montoRestante%100;
+billetes50 = Math.floor(montoRestante / 50);
+montoRestante=montoRestante%50;
+billetes20 = Math.floor(montoRestante / 20);
+montoRestante=montoRestante%20;
+billetes10 = Math.floor(montoRestante / 10);
+montoRestante=montoRestante%10;
+console.log("Para "+(monto)+" hay "+(billetes100)+" billetes de 100"+", hay "+(billetes50)+" billetes de 50"+", hay "+(billetes20)+" billetes de 20, "+(billetes10)+" billetes de 10");
